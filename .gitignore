@@ -1,0 +1,40 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables & secrets
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Jupyter / Data Analytics
+.ipynb_checkpoints/
+data/raw/
+data/**/*.csv
+data/dirty/
+data/processed/
+
+
+# Local SQL databases & logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Excel / Power BI temporary files
+~$*.xlsx
+~$*.xlsm
+~$*.xlsb
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
